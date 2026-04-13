@@ -1,0 +1,38 @@
+/* Custom Utilities */
+.panel-card {
+    @apply bg-darkPanel/40 backdrop-blur-md border border-glassBorder rounded-2xl p-6 shadow-xl relative;
+}
+
+/* Custom Scrollbar */
+.custom-scrollbar::-webkit-scrollbar {
+    width: 6px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+    @apply bg-gray-700/50 rounded-full;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    @apply bg-neonCyan/50;
+}
+
+/* Ripple Animations for Recording */
+@keyframes rippleAnimation {
+    0% {
+        transform: scale(1);
+        opacity: 0.6;
+    }
+    100% {
+        transform: scale(2.5);
+        opacity: 0;
+    }
+}
+
+.animate-ripple {
+    animation: rippleAnimation 1.5s cubic-bezier(0, 0.2, 0.8, 1) infinite;
+}
+
+.animate-ripple-delayed {
+    animation: rippleAnimation 1.5s cubic-bezier(0, 0.2, 0.8, 1) 0.5s infinite;
+}
